@@ -1,0 +1,16 @@
+# Calendario pubblicazioni LEVELUP
+
+| Data | Ora | Short | Stato |
+|---|---|---|---|
+| 9/12 | 14:00 (o 21:30) | RETROGAMING #1 Amiga 1200 THEA1200 | pronto |
+| 9/12 | 19:30 | NEWS GIOCHI #4 GTA 6 ai Game Awards | pronto |
+| 9/12 | 21:30 | GTA 6 guida/trucchi (l'utente invia il testo) | da creare |
+| 11/12 | promemoria 8:00 | Short vincitori Game Awards (promessa fatta nello Short #4) | da creare |
+| 12/12 | - | Confronto Studio: Short 9-12/12 vs 4-8/12 (screenshot dell'utente) | da fare |
+| 15/12 | promemoria 11:00 | Aggiornamento Amiga 1200 uscito? (promessa fatta nello Short Amiga) | da creare |
+
+## Già prodotti l'8/12
+NEWS GIOCHI #1 Darkshaper, #2 Path of Exile 2, #3 patch GTA 6, #4 Game Awards; GTA 6 CONSIGLI #22 e #23; RETROGAMING #1.
+
+## Regole
+Solo testo e musica, nessuna voce. Invito a iscriversi sempre legato a una promessa, con promemoria programmato. Prezzi solo in euro. Fatti verificati su almeno 2 pagine.
