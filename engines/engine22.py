@@ -49,8 +49,8 @@ def art(d,sc,lt,t):
     elif k=='chair':
         house(d,t); lander(d,100,192,t); chair(d,168,184)
         a=int(math.sin(t*8)*2); d.polygon([(168,150+a),(162,142+a),(174,142+a)],fill=YE); ptx(d,168,128,'SEDIA',10,YE)
-        pr=min(1,lt/3.0); d.rectangle([60,268,210,272],fill=(40,40,70)); d.rectangle([60,268,60+int(150*pr),272],fill=LM)
-        ptx(d,135,288,'ASPETTA QUALCHE SECONDO',8,WH)
+        pr=min(1,lt/3.0); d.rectangle([60,266,210,269],fill=(40,40,70)); d.rectangle([60,266,60+int(150*pr),269],fill=LM)
+        ptx(d,135,281,'ASPETTA QUALCHE SECONDO',8,WH)
     elif k=='ufo':
         house(d,t,light=lt<1.0); lander(d,100,192,t); chair(d,168,184)
         ux=-20+(lt/3.0)*320; ufo(d,ux,100+math.sin(t*5)*4,t)
