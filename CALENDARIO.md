@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 9/12 | 14:00 (o 21:30) | RETROGAMING #1 Amiga 1200 THEA1200 | pronto |
 | 9/12 | 19:30 | NEWS GIOCHI #4 GTA 6 ai Game Awards | pronto |
-| 9/12 | 21:30 | GTA 6 guida/trucchi (l'utente invia il testo) | da creare |
+| 9/12 | 21:30 | GTA 6 CONSIGLI #24 Casa UFO di Ambrosia (engine22, v2) | pronto |
 | 11/12 | promemoria 8:00 | Short vincitori Game Awards (promessa fatta nello Short #4) | da creare |
 | 12/12 | - | Confronto Studio: Short 9-12/12 vs 4-8/12 (screenshot dell'utente) | da fare |
 | 15/12 | promemoria 11:00 | Aggiornamento Amiga 1200 uscito? (promessa fatta nello Short Amiga) | da creare |
