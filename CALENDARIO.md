@@ -11,6 +11,7 @@
 | 10/12 | 21:45 | GTA 6 CONSIGLI #26 sirene della polizia (engine26) | pronto |
 | 10/12 | 19:30 / 21:45 | NEWS GIOCHI #6 Astro Bot nel PS Plus (engine27) | pronto |
 | 10-11/12 | da decidere | NEWS GIOCHI #7 Gran Turismo 7 Spec IV Part 2 (engine28) | pronto |
+| 10-11/12 | 21:45 o 19:30 | FORTNITE ALERT #5 Avengers Doomsday (engine31) | pronto |
 | 11/12 | 20:45 | GTA 6 CONSIGLI #28 cervo di Bret (engine30) | pronto |
 | 11/12 | 19:30 | GTA 6 CONSIGLI #27 scatti e FPS su PS5 (engine29) | pronto |
 | 11/12 | promemoria 8:00 | Short vincitori Game Awards (promessa fatta nello Short #4) | da creare |
