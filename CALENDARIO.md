@@ -10,6 +10,7 @@
 | 10/12 | 19:30 | NEWS GIOCHI #5 Spyro: A Realm Beyond (engine25) | pronto |
 | 10/12 | 21:45 | GTA 6 CONSIGLI #26 sirene della polizia (engine26) | pronto |
 | 10/12 | 19:30 / 21:45 | NEWS GIOCHI #6 Astro Bot nel PS Plus (engine27) | pronto |
+| 10-11/12 | da decidere | NEWS GIOCHI #7 Gran Turismo 7 Spec IV Part 2 (engine28) | pronto |
 | 11/12 | promemoria 8:00 | Short vincitori Game Awards (promessa fatta nello Short #4) | da creare |
 | 12/12 | - | Confronto Studio: Short 9-12/12 vs 4-8/12 (screenshot dell'utente) | da fare |
 | 15/12 | promemoria 11:00 | Aggiornamento Amiga 1200 uscito? (promessa fatta nello Short Amiga) | da creare |
