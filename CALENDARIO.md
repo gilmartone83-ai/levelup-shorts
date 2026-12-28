@@ -23,3 +23,4 @@ NEWS GIOCHI #1 Darkshaper, #2 Path of Exile 2, #3 patch GTA 6, #4 Game Awards; G
 
 ## Regole
 Solo testo e musica, nessuna voce. Invito a iscriversi sempre legato a una promessa, con promemoria programmato. Prezzi solo in euro. Fatti verificati su almeno 2 pagine.
+| 28/12 | 09:00 | NEWS GIOCHI #24 GTA 6 marchio SixM (engine32) | programmato |
