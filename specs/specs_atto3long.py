@@ -1,0 +1,18 @@
+S=dict(key='poe2_atto3_lungo_20270102',bpm=90,head='PATH OF EXILE 2 · ATTO 3',source='Fonti: Absolute Gamer 19/12, All Things How 27/12 · Guida non ufficiale, non affiliato a GGG',disclaimer='',scenes=[
+ dict(kind='title',d=7),
+ dict(kind='text',d=8,lines=[('y','ATTO 3'),('w','AREE DAL LIVELLO 33 AL 45'),('c','DALLA PALUDE AL PASSATO VAAL')]),
+ dict(kind='route',head='PERCORSO 1/5',d=11,nodes=[dict(n='SANDSWEPT MARSH',lv=33,k='b',s='ROOTDREDGE'),dict(n='JUNGLE RUINS',lv=34,k='r',s='SILVERFIST'),dict(n='INFESTED BARRENS',lv=35),dict(n='THE VENOM CRYPTS',lv=35,k='r',s='BONUS')],lines=[('y','PRIMA PARTE'),('w','PALUDE, GIUNGLA E CRIPTE VELENOSE'),('c','ZONE DAL LIVELLO 33 AL 35')]),
+ dict(kind='item',zona='JUNGLE RUINS',boss='BOSS: MIGHTY SILVERFIST',big=('+2','PUNTI PASSIVI'),d=8,lines=[('y','PRIMO BONUS'),('w','BATTI MIGHTY SILVERFIST'),('c','2 PUNTI ABILITÀ PASSIVA DELL\'ARMA')]),
+ dict(kind='choice',d=11,lines=[('y','SECONDO BONUS: VENOM CRYPTS'),('w','UN SOLO BONUS TRA TRE'),('c','SCEGLI IN BASE ALLA TUA BUILD')]),
+ dict(kind='route',head='PERCORSO 2/5',d=11,nodes=[dict(n='CHIMERAL WETLANDS',lv=36,k='b',s='XYCLUCIAN'),dict(n='JIQUANI\'S MACHINARIUM',lv=37,k='r',s='BLACKJAW'),dict(n='JIQUANI\'S SANCTUM',lv=38,k='b',s='ZICOATL')],lines=[('y','SECONDA PARTE'),('w','ZONE E BOSS DELLA SECONDA PARTE'),('c','BATTI BLACKJAW PER IL BONUS')]),
+ dict(kind='item',zona='JIQUANI\'S MACHINARIUM',boss='BOSS: BLACKJAW, THE REMNANT',big=('+10%','RESISTENZA AL FUOCO'),col=(255,120,60),d=8,lines=[('y','TERZO BONUS'),('w','BATTI BLACKJAW'),('c','+10% RESISTENZA AL FUOCO')]),
+ dict(kind='route',head='PERCORSO 3/5',d=11,nodes=[dict(n='TEMPLE E TRIAL OF CHAOS',lv=38),dict(n='MATLAN WATERWAYS',lv=39),dict(n='THE AZAK BOG',lv=40,k='r',s='IGNAGDUK'),dict(n='THE DROWNED CITY',lv=40)],lines=[('y','TERZA PARTE'),('w','DAI TEMPLI ALLE ACQUE E ALLA PALUDE'),('c','BATTI IGNAGDUK PER IL BONUS')]),
+ dict(kind='item',zona='THE AZAK BOG',boss='BOSS: IGNAGDUK, THE BOG WITCH',big=('+30','SPIRITO'),col=(120,220,255),d=8,lines=[('y','QUARTO BONUS'),('w','BATTI IGNAGDUK, LA STREGA'),('c','+30 SPIRITO PERMANENTE')]),
+ dict(kind='route',head='PERCORSO 4/5',d=11,nodes=[dict(n='THE MOLTEN VAULT',lv=41,k='b',s='MEKTUL'),dict(n='APEX OF FILTH',lv=41,k='b',s='QUEEN OF FILTH'),dict(n='TEMPLE OF KOPEC',lv=42,k='b',s='KETZULI')],lines=[('y','QUARTA PARTE'),('w','TRE BOSS: FORGIA, FANGO E TEMPIO'),('c','PREPARATI AL PASSATO')]),
+ dict(kind='text',d=8,lines=[('y','VIAGGIO NEL TEMPO'),('w','POI SI TORNA NEL PASSATO'),('c','LE ULTIME AREE SONO VAAL')]),
+ dict(kind='route',head='PERCORSO 5/5',d=11,nodes=[dict(n='UTZAAL',lv=43,k='b',s='VIPER NAPUATZI'),dict(n='AGGORAT',lv=44,k='r',s='ALTARE'),dict(n='THE BLACK CHAMBERS',lv=45,k='b',s='DORYANI')],lines=[('y','ULTIMA PARTE'),('w','UTZAAL, AGGORAT E LE BLACK CHAMBERS'),('c','IL FINALE È CON DORYANI')]),
+ dict(kind='item',zona='AGGORAT',boss='ALTARE DEL SACRIFICIO',big=('+2','PUNTI PASSIVI'),d=8,lines=[('y','QUINTO BONUS'),('w','USA IL SACRIFICIAL HEART'),('c','SULL\'ALTARE DEL SACRIFICIO')]),
+ dict(kind='boss',d=10,lines=[('y','BOSS FINALE: DORYANI'),('w','NELLE BLACK CHAMBERS'),('c','ULTIMO BOSS DELL\'ATTO 3')]),
+ dict(kind='sum',d=12,lines=[('y','RIEPILOGO'),('w','5 BONUS PERMANENTI IN TUTTO L\'ATTO 3'),('c','NON SALTARNE NESSUNO')]),
+ dict(kind='bell',d=8,lines=[('y','QUALE BONUS HAI SCELTO?'),('w','SCRIVILO NEI COMMENTI'),('c','ISCRIVITI A LEVELUP')]),
+])
