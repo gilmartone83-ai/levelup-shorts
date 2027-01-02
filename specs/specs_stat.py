@@ -1,0 +1,9 @@
+S=dict(key='gta6_stat_20270102',bpm=132,badge='GTA 6 #60',source='Fonti: UAGNA (10/12), Everyeye (13/12), GameSpot (28/11)',disclaimer='Guida non ufficiale. Non affiliato a Rockstar Games.',cta='ISCRIVITI A LEVELUP',cta_y=312,scenes=[
+ dict(kind='hudart',art='hook',d=2.4,badge='BONUS',lines=[('y','GTA 6: MAX PER SEMPRE'),('w','SALUTE, RESISTENZA, FOCUS')]),
+ dict(kind='hudart',art='gym',d=2.6,badge='BASE',lines=[('y','PRIMA LA PALESTRA'),('w','BONUS GRADUALE OGNI GIORNO'),('c','SALUTE E RESISTENZA')]),
+ dict(kind='hudart',art='card',stat='HP',boost=['HP'],tag='SALUTE',nome='CIRCLES OF HELL',righe=['DI NOTTE A NORD DI PORT GELLHORN','GARAGE CON PORTA ROSSA E METAL','PARLA CON I DUE METALLARI'],d=3.2,badge='1',lines=[('y','SALUTE AL MASSIMO'),('w','CIRCLES OF HELL'),('c','GARAGE ROSSO, DI NOTTE')]),
+ dict(kind='hudart',art='card',stat='ST',boost=['ST'],tag='RESISTENZA',nome='KYLE E LA FRAGOLA',righe=['CERCA I VOLANTINI DEL PILOTA','VOLA CON IL SUO AEREO AGRICOLO','FAI I SUOI LAVORI, POI LA FRAGOLA'],note='OPPURE THE FINAL FLUSH',d=3.4,badge='2',lines=[('y','RESISTENZA PERMANENTE'),('w','FRAGOLA SPECIALE DI KYLE'),('c','O LA MISSIONE FINAL FLUSH')]),
+ dict(kind='hudart',art='card',stat='FC',boost=['FC'],tag='CONCENTRAZIONE',nome='BRAINWASHED',righe=['A VICE CITY PARLA CON L\'UOMO','AL MONUMENTO IAA FRIENDS OF FREEDOM','ESPLORA I BUNKER DEL PRESIDENTE'],note='OPPURE IL RUM DI SHIRLEY',d=3.4,badge='3',lines=[('y','PIÙ CONCENTRAZIONE'),('w','MISSIONE BRAINWASHED'),('c','O IL RUM DI SHIRLEY')]),
+ dict(kind='hudart',art='card',stat='ALL',boost=['HP','ST','FC'],tag='TUTTE E TRE',nome='RAPIMENTO ALIENO',righe=['DI NOTTE, DA SOLO IN AUTO','SEGUI L\'AUTO COI FARI LAMPEGGIANTI','FINO ALLA DONNA SULLA STRADA'],d=3.0,badge='4',lines=[('y','UN SOLO EVENTO'),('w','ALZA TUTTE E 3 LE BARRE'),('c','COMPLETA LA CATENA')]),
+ dict(kind='bell',d=2.8,badge='COMMENTA',lines=[('y','QUALE FAI PER PRIMO?'),('w','SCRIVILO NEI COMMENTI'),('c','ISCRIVITI A LEVELUP')]),
+])
